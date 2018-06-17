@@ -22,6 +22,15 @@ https://github.com/david-gpu/srez
 
 Pulse design
 https://github.com/ekgibbons/slr/blob/master/python/slr.py
+https://github.com/LarsonLab/Spectral-Spatial-RF-Pulse-Design
+https://scion.duhs.duke.edu/vespa/
+
+Spectroscopy
+https://scion.duhs.duke.edu/vespa/gamma
+https://github.com/chenkonturek/MRS_MRI_libs
+https://github.com/openmrslab/suspect
+https://github.com/SIVICLab/sivic
+
 
 
 Diffusion
@@ -33,6 +42,9 @@ https://github.com/nipy/dipy
 https://github.com/AthenaEPI/dmipy
 https://www.nitrc.org/projects/noddi_toolbox
 https://github.com/cbclab/MDT
+https://github.com/NYU-DiffusionMRI/Diffusion-Kurtosis-Imaging
+
+
 
 Radiomics
 https://github.com/Radiomics/pyradiomics
@@ -41,6 +53,10 @@ https://pypi.org/project/MedPy/
 
 FDTD
 https://github.com/stevengj/meep
+
+FDFD
+http://www.mit.edu/~wsshin/maxwellfdfd.html
+
 
 Image reconstruction
 https://github.com/mrirecon/bart
@@ -75,6 +91,8 @@ https://github.com/k7hoven/blochsimu
 https://github.com/mriesch-tum/mbsolve
 https://pypi.org/project/blochsimu/
 http://qutip.org/download.html
+http://www.drcmr.dk/bloch
+
 
 
 
@@ -115,6 +133,9 @@ https://github.com/kingjr/ecoggui
 
 NI Learn for Brain Mapping
 https://github.com/nilearn/nilearn
+https://github.com/WinawerLab
+https://github.com/mwaskom/lyman
+
 
 Susceptibility Mapping
 https://github.com/lruthotto/QSMReconstruction.m
@@ -130,6 +151,10 @@ https://github.com/magland/sequencetree5
 https://pulseq.github.io/
 https://toppemri.github.io/
 http://www.jemris.org/ug_command_line.html
+
+
+Compressed Sensing
+https://github.com/topics/compressed-sensing
 
 
 
