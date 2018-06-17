@@ -89,3 +89,14 @@ https://github.com/jakevdp/nufftpy
 Registration
 https://pypi.org/project/imreg_dft/
 https://simpleelastix.github.io/
+
+T2 Mapping
+https://github.com/gattia/PyMap
+
+fMRI and pupil size analysis
+https://github.com/tknapen/FIRDeconvolution
+
+Intracranial electrodes in MRI
+https://github.com/kingjr/ecoggui
+
+
