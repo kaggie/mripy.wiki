@@ -46,3 +46,7 @@ https://github.com/gadgetron/gadgetron-python-ismrmrd-client
 https://github.com/gadgetron/gadgetron
 https://github.com/ismrmrd/ismrmrd-python
 
+RF Coils
+https://github.com/neuropoly/coil_simulation_web
+https://github.com/BIC-MNI/mrisim
+https://github.com/leoliuf/MRiLab
