@@ -36,3 +36,13 @@ https://www.nitrc.org/projects/noddi_toolbox
 Radiomics
 https://github.com/Radiomics/pyradiomics
 https://github.com/Radiomics/SlicerRadiomics
+
+FDTD
+https://github.com/stevengj/meep
+
+Image reconstruction
+https://github.com/mrirecon/bart
+https://github.com/gadgetron/gadgetron-python-ismrmrd-client
+https://github.com/gadgetron/gadgetron
+https://github.com/ismrmrd/ismrmrd-python
+
