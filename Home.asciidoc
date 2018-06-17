@@ -50,3 +50,28 @@ RF Coils
 https://github.com/neuropoly/coil_simulation_web
 https://github.com/BIC-MNI/mrisim
 https://github.com/leoliuf/MRiLab
+https://github.com/usc-mrel/lowfieldsim
+https://github.com/adamkettinger/phase-optimization-for-VCC
+
+
+CEST Sources
+https://github.com/cest-sources/BM_sim_fit
+
+SPGR
+https://github.com/mezera/mrQ
+
+Bloch Equations
+https://github.com/bretglun/BlochBuster
+https://github.com/leoliuf/MRiLab
+
+T1 T2 Shuffling
+https://github.com/jtamir/t2shuffling-support
+
+MR Fingerprinting
+https://github.com/welcheb/Hamburg_MRF_workshop_VUMC_results
+https://github.com/peng-cao/mripy
+https://www.ismrm.org/mri_unbound/sequence.htm
+
+Non-Uniform FFT
+https://github.com/dfm/python-nufft
+https://github.com/jakevdp/nufftpy
