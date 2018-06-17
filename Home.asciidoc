@@ -56,6 +56,7 @@ https://github.com/adamkettinger/phase-optimization-for-VCC
 
 Finite Element
 http://sfepy.org/doc-devel/index.html
+https://github.com/AppliedMechanics-EAFIT/SolidsPy
 
 
 CEST Sources
