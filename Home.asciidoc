@@ -54,6 +54,9 @@ https://github.com/leoliuf/MRiLab
 https://github.com/usc-mrel/lowfieldsim
 https://github.com/adamkettinger/phase-optimization-for-VCC
 
+Finite Element
+http://sfepy.org/doc-devel/index.html
+
 
 CEST Sources
 https://github.com/cest-sources/BM_sim_fit
