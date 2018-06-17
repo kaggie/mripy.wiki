@@ -115,5 +115,13 @@ https://github.com/daiweis05/QITK
 Neuroimaging in Python
 https://github.com/swederik/nipype
 
+Pulse Sequence Design
+https://github.com/pulseq/pulseq
+https://github.com/magland/sequencetree5
+https://pulseq.github.io/
+https://toppemri.github.io/
+
+
+
 
 
