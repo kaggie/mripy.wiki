@@ -30,6 +30,8 @@ https://scion.duhs.duke.edu/vespa/gamma
 https://github.com/chenkonturek/MRS_MRI_libs
 https://github.com/openmrslab/suspect
 https://github.com/SIVICLab/sivic
+https://github.com/cni/MRS
+https://github.com/jjhelmus/nmrglue
 
 
 
@@ -145,6 +147,7 @@ https://github.com/daiweis05/QITK
 
 Neuroimaging in Python
 https://github.com/swederik/nipype
+http://nipype.readthedocs.io/en/latest/devel/software_using_nipype.html
 
 Pulse Sequence Design
 https://github.com/pulseq/pulseq
