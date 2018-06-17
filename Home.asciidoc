@@ -164,3 +164,6 @@ https://github.com/jtamir/mri-sim-py/blob/master/epg/epg.py
 http://mrsrl.stanford.edu/~brian/bloch/
 
 
+https://www.ismrm.org/MR-Hub/
+https://www.google.com/search?q=opensource+imaging&ie=utf-8&oe=utf-8&client=firefox-b-ab
+
