@@ -32,10 +32,12 @@ https://diffusionmritool.github.io/tutorial_qspacesampling.html
 https://github.com/nipy/dipy
 https://github.com/AthenaEPI/dmipy
 https://www.nitrc.org/projects/noddi_toolbox
+https://github.com/cbclab/MDT
 
 Radiomics
 https://github.com/Radiomics/pyradiomics
 https://github.com/Radiomics/SlicerRadiomics
+https://pypi.org/project/MedPy/
 
 FDTD
 https://github.com/stevengj/meep
@@ -90,13 +92,28 @@ Registration
 https://pypi.org/project/imreg_dft/
 https://simpleelastix.github.io/
 
-T2 Mapping
+T1 and T2 Mapping
 https://github.com/gattia/PyMap
+https://github.com/gdurin/pyFitting
+https://github.com/neuropoly/qMRLab
+
 
 fMRI and pupil size analysis
 https://github.com/tknapen/FIRDeconvolution
 
 Intracranial electrodes in MRI
 https://github.com/kingjr/ecoggui
+
+NI Learn for Brain Mapping
+https://github.com/nilearn/nilearn
+
+Susceptibility Mapping
+https://github.com/lruthotto/QSMReconstruction.m
+https://github.com/mathieuboudreau/qsm-tools
+https://github.com/daiweis05/QITK
+
+Neuroimaging in Python
+https://github.com/swederik/nipype
+
 
 
