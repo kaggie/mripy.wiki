@@ -33,3 +33,6 @@ https://github.com/nipy/dipy
 https://github.com/AthenaEPI/dmipy
 https://www.nitrc.org/projects/noddi_toolbox
 
+Radiomics
+https://github.com/Radiomics/pyradiomics
+https://github.com/Radiomics/SlicerRadiomics
