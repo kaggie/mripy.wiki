@@ -92,7 +92,7 @@ https://github.com/mriesch-tum/mbsolve
 https://pypi.org/project/blochsimu/
 http://qutip.org/download.html
 http://www.drcmr.dk/bloch
-
+https://github.com/jtamir/mri-sim-py/blob/master/epg/epg.py
 
 
 
