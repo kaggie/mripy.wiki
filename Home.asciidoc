@@ -1,0 +1,35 @@
+Welcome to the mripy wiki!
+
+
+Machine learning
+https://github.com/js3611/Deep-MRI-Reconstruction
+https://github.com/Kamnitsask/deepmedic
+
+Github.com/FlorianKnoll
+
+
+Colah.github.io/post/2015-08-Backprop
+
+
+General Machine Learning (not MRI)
+https://github.com/KaimingHe/deep-residual-networks
+https://github.com/ry/tensorflow-resnet
+https://github.com/pytorch/vision/blob/master/torchvision/models/resnet.py
+https://github.com/DeepLearnPhysics/pytorch-resnet-example
+https://github.com/alexjc/neural-enhance
+https://github.com/david-gpu/srez
+
+
+Pulse design
+https://github.com/ekgibbons/slr/blob/master/python/slr.py
+
+
+Diffusion
+https://github.com/flohorovicic/pynoddy
+https://github.com/ecaruyer/qspace
+https://github.com/jsjol/NOW
+https://diffusionmritool.github.io/tutorial_qspacesampling.html
+https://github.com/nipy/dipy
+https://github.com/AthenaEPI/dmipy
+https://www.nitrc.org/projects/noddi_toolbox
+
