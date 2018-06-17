@@ -70,6 +70,15 @@ https://github.com/mezera/mrQ
 Bloch Equations
 https://github.com/bretglun/BlochBuster
 https://github.com/leoliuf/MRiLab
+https://github.com/neji49/bloch-simulator-python
+https://github.com/k7hoven/blochsimu
+https://github.com/mriesch-tum/mbsolve
+https://pypi.org/project/blochsimu/
+http://qutip.org/download.html
+
+
+
+
 
 T1 T2 Shuffling
 https://github.com/jtamir/t2shuffling-support
@@ -120,6 +129,7 @@ https://github.com/pulseq/pulseq
 https://github.com/magland/sequencetree5
 https://pulseq.github.io/
 https://toppemri.github.io/
+http://www.jemris.org/ug_command_line.html
 
 
 
