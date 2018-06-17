@@ -179,3 +179,9 @@ http://mridata.org/
 Biobank
 https://oai.epi-ucsf.org/datarelease/
 http://www.ukbiobank.ac.uk/
+
+MEG
+https://github.com/mne-tools/mne-hcp
+
+Connectome
+https://www.nitrc.org/projects/cviewer/
