@@ -75,3 +75,7 @@ https://www.ismrm.org/mri_unbound/sequence.htm
 Non-Uniform FFT
 https://github.com/dfm/python-nufft
 https://github.com/jakevdp/nufftpy
+
+Registration
+https://pypi.org/project/imreg_dft/
+https://simpleelastix.github.io/
