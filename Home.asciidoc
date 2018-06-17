@@ -105,6 +105,7 @@ MR Fingerprinting
 https://github.com/welcheb/Hamburg_MRF_workshop_VUMC_results
 https://github.com/peng-cao/mripy
 https://www.ismrm.org/mri_unbound/sequence.htm
+https://bitbucket.org/asslaender/nyu_mrf_recon
 
 https://github.com/Corey-Zumar/MRI-Reconstruction
 https://github.com/StephanZheng/neural-fingerprinting
