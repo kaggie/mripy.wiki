@@ -185,3 +185,13 @@ https://github.com/mne-tools/mne-hcp
 
 Connectome
 https://www.nitrc.org/projects/cviewer/
+
+OpenSource MRI
+Openmri.github.io/ocra
+https://github.com/opencore     Opencore nmr
+https://github.com/mtwieg/NMR/commits?author=mtwieg  Mtwieg github.com  
+medusa Stanford
+Gr-MRI
+Od1n
+Pulseq
+OCRA
