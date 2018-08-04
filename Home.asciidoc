@@ -73,6 +73,7 @@ https://github.com/BIC-MNI/mrisim
 https://github.com/leoliuf/MRiLab
 https://github.com/usc-mrel/lowfieldsim
 https://github.com/adamkettinger/phase-optimization-for-VCC
+https://github.com/thanospol/MARIE
 
 Finite Element
 http://sfepy.org/doc-devel/index.html
