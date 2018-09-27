@@ -19,6 +19,8 @@ https://github.com/DeepLearnPhysics/pytorch-resnet-example
 https://github.com/alexjc/neural-enhance
 https://github.com/david-gpu/srez
 
+https://github.com/mriphysics
+
 
 Pulse design
 https://github.com/ekgibbons/slr/blob/master/python/slr.py
