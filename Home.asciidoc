@@ -1,18 +1,15 @@
 Welcome to the mripy wiki!
 
 
-Machine learning
-https://github.com/js3611/Deep-MRI-Reconstruction
-https://github.com/Kamnitsask/deepmedic
-
-Github.com/FlorianKnoll
-
-
-Colah.github.io/post/2015-08-Backprop
+## Machine learning
+* https://github.com/js3611/Deep-MRI-Reconstruction
+* https://github.com/Kamnitsask/deepmedic
+* Github.com/FlorianKnoll
+* Colah.github.io/post/2015-08-Backprop
 
 
-General Machine Learning (not MRI)
-https://github.com/KaimingHe/deep-residual-networks
+## General Machine Learning (not MRI)
+* https://github.com/KaimingHe/deep-residual-networks
 https://github.com/ry/tensorflow-resnet
 https://github.com/pytorch/vision/blob/master/torchvision/models/resnet.py
 https://github.com/DeepLearnPhysics/pytorch-resnet-example
@@ -22,12 +19,12 @@ https://github.com/david-gpu/srez
 https://github.com/mriphysics
 
 
-Pulse design
+## Pulse design
 https://github.com/ekgibbons/slr/blob/master/python/slr.py
 https://github.com/LarsonLab/Spectral-Spatial-RF-Pulse-Design
 https://scion.duhs.duke.edu/vespa/
 
-Spectroscopy
+## Spectroscopy
 https://scion.duhs.duke.edu/vespa/gamma
 https://github.com/chenkonturek/MRS_MRI_libs
 https://github.com/openmrslab/suspect
@@ -37,7 +34,7 @@ https://github.com/jjhelmus/nmrglue
 
 
 
-Diffusion
+## Diffusion
 https://github.com/flohorovicic/pynoddy
 https://github.com/ecaruyer/qspace
 https://github.com/jsjol/NOW
@@ -50,26 +47,26 @@ https://github.com/NYU-DiffusionMRI/Diffusion-Kurtosis-Imaging
 
 
 
-Radiomics
+## Radiomics
 https://github.com/Radiomics/pyradiomics
 https://github.com/Radiomics/SlicerRadiomics
 https://pypi.org/project/MedPy/
 
-FDTD
+## FDTD
 https://github.com/stevengj/meep
 
-FDFD
+## FDFD
 http://www.mit.edu/~wsshin/maxwellfdfd.html
 
 
-Image reconstruction
+## Image reconstruction
 https://github.com/mrirecon/bart
 https://github.com/gadgetron/gadgetron-python-ismrmrd-client
 https://github.com/gadgetron/gadgetron
 https://github.com/ismrmrd/ismrmrd-python
 https://github.com/mikgroup/espirit-python
 
-RF Coils
+## RF Coils
 https://github.com/neuropoly/coil_simulation_web
 https://github.com/BIC-MNI/mrisim
 https://github.com/leoliuf/MRiLab
@@ -77,18 +74,18 @@ https://github.com/usc-mrel/lowfieldsim
 https://github.com/adamkettinger/phase-optimization-for-VCC
 https://github.com/thanospol/MARIE
 
-Finite Element
+## Finite Element
 http://sfepy.org/doc-devel/index.html
 https://github.com/AppliedMechanics-EAFIT/SolidsPy
 
 
-CEST Sources
+## CEST Sources
 https://github.com/cest-sources/BM_sim_fit
 
-SPGR
+## SPGR
 https://github.com/mezera/mrQ
 
-Bloch Equations
+## Bloch Equations
 https://github.com/bretglun/BlochBuster
 https://github.com/leoliuf/MRiLab
 https://github.com/neji49/bloch-simulator-python
@@ -103,10 +100,10 @@ https://github.com/jtamir/mri-sim-py/blob/master/epg/epg.py
 
 
 
-T1 T2 Shuffling
+## T1 T2 Shuffling
 https://github.com/jtamir/t2shuffling-support
 
-MR Fingerprinting
+## MR Fingerprinting
 https://github.com/welcheb/Hamburg_MRF_workshop_VUMC_results
 https://github.com/peng-cao/mripy
 https://www.ismrm.org/mri_unbound/sequence.htm
@@ -117,42 +114,42 @@ https://github.com/StephanZheng/neural-fingerprinting
 
 
 
-Non-Uniform FFT
+## Non-Uniform FFT
 https://github.com/dfm/python-nufft
 https://github.com/jakevdp/nufftpy
 
-Registration
+## Registration
 https://pypi.org/project/imreg_dft/
 https://simpleelastix.github.io/
 
-T1 and T2 Mapping
+## T1 and T2 Mapping
 https://github.com/gattia/PyMap
 https://github.com/gdurin/pyFitting
 https://github.com/neuropoly/qMRLab
 
 
-fMRI and pupil size analysis
+## fMRI and pupil size analysis
 https://github.com/tknapen/FIRDeconvolution
 
-Intracranial electrodes in MRI
+## Intracranial electrodes in MRI
 https://github.com/kingjr/ecoggui
 
-NI Learn for Brain Mapping
+## NI Learn for Brain Mapping
 https://github.com/nilearn/nilearn
 https://github.com/WinawerLab
 https://github.com/mwaskom/lyman
 
 
-Susceptibility Mapping
+## Susceptibility Mapping
 https://github.com/lruthotto/QSMReconstruction.m
 https://github.com/mathieuboudreau/qsm-tools
 https://github.com/daiweis05/QITK
 
-Neuroimaging in Python
+## Neuroimaging in Python
 https://github.com/swederik/nipype
 http://nipype.readthedocs.io/en/latest/devel/software_using_nipype.html
 
-Pulse Sequence Design
+## Pulse Sequence Design
 https://github.com/pulseq/pulseq
 https://github.com/magland/sequencetree5
 https://pulseq.github.io/
@@ -160,11 +157,11 @@ https://toppemri.github.io/
 http://www.jemris.org/ug_command_line.html
 
 
-Compressed Sensing
+## Compressed Sensing
 https://github.com/topics/compressed-sensing
 
 
-Spin echo
+## Spin echo
 https://github.com/jyhmiinlin/cineFSE
 https://github.com/jtamir/mri-sim-py/blob/master/epg/epg.py
 http://mrsrl.stanford.edu/~brian/bloch/
@@ -184,13 +181,13 @@ http://mridata.org/
 * http://www.ukbiobank.ac.uk/
 * http://cai2r.net/resources/software/one-hundred-knee-mri-cases
 
-MEG
+## MEG
 https://github.com/mne-tools/mne-hcp
 
-Connectome
+## Connectome
 https://www.nitrc.org/projects/cviewer/
 
-OpenSource MRI
+## OpenSource MRI
 Openmri.github.io/ocra
 https://github.com/opencore     Opencore nmr
 https://github.com/mtwieg/NMR/commits?author=mtwieg  Mtwieg github.com  
