@@ -205,3 +205,6 @@ dicom 2 stl
 https://github.com/dave3d/dicom2stl
 https://w.wol.ph/2015/07/10/rendering-stl-files-matplotlib-numpy-stl/
 numpy-stl
+
+
+https://gitlab.com/mariadeprez/irtk-public
